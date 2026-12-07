@@ -225,6 +225,8 @@ footer {
     gap: 25px;
     align-items: center;
     justify-content: space-around;
+}.t p{
+    color:black;
 }
 
 .button {
