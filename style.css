@@ -105,6 +105,7 @@ h2 {
     color: silver;
     text-shadow: 0 0 5px silver;
     font-size: 18px;
+    padding:10px;
 }
 
 .mode {
